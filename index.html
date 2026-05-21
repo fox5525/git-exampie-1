@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aroma & Bloom - ร้านคาเฟ่และร้านจัดดอกไม้สไตล์โมเดิร์นโบทานิคอล สัมผัสกาแฟสูตรพิเศษที่เสิร์ฟท่ามกลางกลิ่นหอมของมวลดอกไม้อบอุ่นใจ">
+    <meta name="keywords" content="คาเฟ่โบทานิคอล, ร้านกาแฟ, ร้านดอกไม้, เบเกอรี่อบสดใหม่, Aroma & Bloom">
+    <title>Aroma & Bloom | คาเฟ่และร้านดอกไม้สไตล์มินิมอล-โบทานิคอล</title>
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. Header & Navigation (Unique ID for testing) -->
+    <header id="mainHeader">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="headerLogo">
+                Aroma<span>&</span>Bloom
+            </a>
+            
+            <button class="nav-toggle" id="menuToggleButton" aria-label="เปิดเมนูนำทาง">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav class="nav-links" id="navLinksContainer">
+                <a href="index.html" class="active" id="navHome">หน้าแรก</a>
+                <a href="about.html" id="navAbout">เกี่ยวกับเรา</a>
+                <a href="contact.html" id="navContact">ติดต่อเรา</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section (Unique ID) -->
+    <section class="hero" id="homeHero" style="background-image: url('https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&q=80&w=1600');">
+        <div class="container">
+            <div class="hero-inner">
+                <span class="hero-subtitle reveal">Welcome to Aroma & Bloom</span>
+                <h1 class="reveal reveal-delay-1">ธรรมชาติรังสรรค์ กาแฟและมวลดอกไม้</h1>
+                <p class="reveal reveal-delay-2">สัมผัสประสบการณ์สุดพรีเมียมในคาเฟ่ที่ถูกโอบล้อมด้วยธรรมชาติ เสิร์ฟกาแฟคราฟต์รสชาติดีคู่กับเบเกอรี่อบใหม่ทุกวัน พร้อมบริการจัดดอกไม้สดที่รังสรรค์ด้วยความใส่ใจ</p>
+                <div class="hero-buttons reveal reveal-delay-3">
+                    <a href="#featured-products" class="btn btn-accent" id="btnExploreProducts">สำรวจร้านเรา</a>
+                    <a href="contact.html" class="btn btn-outline-white" id="btnContactUsHero">ติดต่อเรา</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Our Concept Section (Semantic HTML) -->
+    <section class="section-padding" id="ourConcept">
+        <div class="container text-center">
+            <div class="reveal">
+                <h2 class="decorated center">รสนิยมและความเป็นธรรมชาติ</h2>
+                <p style="max-width: 700px; margin: 0 auto 50px auto; font-size: 1.1rem;">
+                    เราเชื่อว่าความรื่นรมย์ที่แท้จริงเกิดจากการประสานกันของประสาทสัมผัส ทั้งกลิ่นหอมของกาแฟบดใหม่ รสชาติของเบเกอรี่ที่กลมกล่อม และความงามอันสดชื่นของมวลดอกไม้ที่ประดับประดาอยู่รอบกาย
+                </p>
+            </div>
+            
+            <div class="grid-3" id="conceptGrid">
+                <!-- Concept Card 1 -->
+                <div class="value-card reveal reveal-delay-1">
+                    <div class="value-icon">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <h3>Specialty Coffee</h3>
+                    <p>เมล็ดกาแฟสายพันธุ์ดี คัดสรรพิเศษจากไร่กาแฟแบบยั่งยืน คั่วบดและสกัดอย่างพิถีพิถันโดยบาริสต้ามืออาชีพ</p>
+                </div>
+                <!-- Concept Card 2 -->
+                <div class="value-card reveal reveal-delay-2">
+                    <div class="value-icon">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3>Fresh Flowers</h3>
+                    <p>บริการจัดดอกไม้สดและแห้งหลากหลายสไตล์สำหรับมอบให้ในโอกาสพิเศษ หรือประดับตกแต่งบ้านและงานอีเวนต์</p>
+                </div>
+                <!-- Concept Card 3 -->
+                <div class="value-card reveal reveal-delay-3">
+                    <div class="value-icon">
+                        <i class="fa-solid fa-bread-slice"></i>
+                    </div>
+                    <h3>Handcrafted Bakery</h3>
+                    <p>ขนมอบสดใหม่สไตล์ฝรั่งเศส ใช้เนยแท้นำเข้า คัดวัตถุดิบพรีเมียม เพื่อให้ได้สัมผัสที่หอมนุ่มอร่อยในทุกๆ คำ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Featured Products Grid (Semantic HTML & Unique ID) -->
+    <section class="section-padding" id="featured-products" style="background-color: #f3eee3;">
+        <div class="container">
+            <div class="reveal">
+                <h2 class="decorated">ซิกเนเจอร์ประจำร้าน</h2>
+                <p style="margin-bottom: 50px; max-width: 600px;">ขอแนะนำเมนูและผลงานสร้างสรรค์ยอดนิยมของลูกค้า ที่พร้อมให้คุณมาลองเปิดประสบการณ์ด้วยตัวเองได้ทุกวัน</p>
+            </div>
+            
+            <div class="grid-3">
+                <!-- Product Card 1 -->
+                <article class="card reveal reveal-delay-1">
+                    <div class="card-img-wrapper">
+                        <span class="card-tag">Best Seller</span>
+                        <img src="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&q=80&w=800" alt="กาแฟลาเต้โบทานิคอล">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Lavender Latte</h3>
+                        <p class="card-price">฿ 145</p>
+                        <p>กาแฟลาเต้นุ่มนวล ผสานกลิ่นหอมสกัดจากดอกลาเวนเดอร์ออร์แกนิก ท็อปด้วยฟองนมหนานุ่ม ลายลาเต้อาร์ตสุดประณีต</p>
+                    </div>
+                </article>
+
+                <!-- Product Card 2 -->
+                <article class="card reveal reveal-delay-2">
+                    <div class="card-img-wrapper">
+                        <span class="card-tag">Craft</span>
+                        <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&q=80&w=800" alt="ช่อดอกไม้สด">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Aroma Garden Bouquet</h3>
+                        <p class="card-price">เริ่มต้น ฿ 1,200</p>
+                        <p>ช่อดอกไม้จัดมือผสานดอกกุหลาบอังกฤษสีพาสเทลและใบยูคาลิปตัส ห่อด้วยกระดาษคราฟต์ เรียบหรูสไตล์ปารีเซียง</p>
+                    </div>
+                </article>
+
+                <!-- Product Card 3 -->
+                <article class="card reveal reveal-delay-3">
+                    <div class="card-img-wrapper">
+                        <span class="card-tag">Fresh Daily</span>
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=800" alt="เบเกอรี่อบสด">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Almond Croissant</h3>
+                        <p class="card-price">฿ 110</p>
+                        <p>ครัวซองต์เนยสดฝรั่งเศส แป้งบางกรอบนอกนุ่มใน สอดไส้ครีมอัลมอนด์สูตรหวานน้อย โรยด้วยอัลมอนด์สไลด์อบกรอบ</p>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center" style="margin-top: 50px;">
+                <a href="about.html" class="btn btn-outline" id="btnLearnMoreProducts">ดูข้อมูลเพิ่มเติมเกี่ยวกับร้านเรา</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Testimonial Section (Unique ID) -->
+    <section class="section-padding testimonial-section" id="customerReviews">
+        <div class="container">
+            <div class="reveal text-center">
+                <span style="color: var(--accent); font-family: var(--font-heading); font-style: italic; font-size: 1.3rem; display: block; margin-bottom: 10px;">Testimonials</span>
+                <h2 class="decorated center">เสียงตอบรับจากลูกค้าคนสำคัญ</h2>
+                <p style="color: rgba(255, 255, 255, 0.7); max-width: 600px; margin: 0 auto 50px auto;">ความพึงพอใจของลูกค้าคือสิ่งที่เราให้ความสำคัญที่สุด และนี่คือบางส่วนของรีวิวจากผู้ที่ได้เข้ามาเยี่ยมชมและสัมผัสบรรยากาศ</p>
+            </div>
+            
+            <div class="grid-3">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card reveal reveal-delay-1">
+                    <p class="testimonial-quote">"ประทับใจตั้งแต่ก้าวแรกที่เดินเข้าร้าน กลิ่นดอกไม้หอมอ่อนๆ กับบรรยากาศสีเขียวอบอุ่นสบายตามาก กาแฟ Lavender Latte รสชาติดี มีความหอมเป็นเอกลักษณ์ ครัวซองต์กรอบอร่อยมากค่ะ"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="คุณณิชาภา" class="author-img">
+                        <div class="author-info">
+                            <h4>คุณณิชาภา</h4>
+                            <span>ลูกค้าประจำ (Local Guide)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card reveal reveal-delay-2">
+                    <p class="testimonial-quote">"ให้ทางร้านช่วยจัดช่อดอกไม้สดส่งให้คุณแม่เนื่องในวันเกิด ช่อดอกไม้จัดมาได้สวย หรูหรา ถูกใจคุณแม่มาก บาริสต้าและพนักงานบริการดี อธิบายสายพันธุ์เมล็ดกาแฟได้เข้าใจง่าย ชอบมากๆ ครับ"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="คุณกิตติธัช" class="author-img">
+                        <div class="author-info">
+                            <h4>คุณกิตติธัช</h4>
+                            <span>ลูกค้าทั่วไป</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <p class="testimonial-quote">"ร้านมีที่นั่งทำงานและมุมถ่ายรูปน่ารักๆ เยอะมาก บริการขนมอบและดอกไม้สดชื่นใจทุกครั้งที่มา ที่สำคัญ กาแฟลาเต้อาร์ตทำออกมาได้ประณีตสวยงามมาก คุ้มค่าราคามากค่ะแนะนำเลย!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150" alt="คุณพิชชานันท์" class="author-img">
+                        <div class="author-info">
+                            <h4>คุณพิชชานันท์</h4>
+                            <span>นักเขียนบล็อกรีวิวอาหาร</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer Section (Semantic & Responsive) -->
+    <footer id="mainFooter">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Footer Brand Column -->
+                <div class="footer-brand">
+                    <h3 id="footerLogo">Aroma<span>&</span>Bloom</h3>
+                    <p>คาเฟ่และร้านดอกไม้สไตล์โบทานิคอลที่ผสมผสานรสสัมผัสหอมละมุนของกาแฟเข้ากับความงดงามธรรมชาติเพื่อสร้างวันพิเศษให้กับคุณ</p>
+                    <div class="social-links" id="footerSocials">
+                        <a href="#" class="social-icon" aria-label="Facebook Link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram Link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Line Link"><i class="fab fa-line"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links Column -->
+                <div class="footer-col">
+                    <h4>ลิงก์ด่วน</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">หน้าแรก</a></li>
+                        <li><a href="about.html">เกี่ยวกับเรา</a></li>
+                        <li><a href="contact.html">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Store Hours Column -->
+                <div class="footer-col">
+                    <h4>เวลาเปิดทำการ</h4>
+                    <ul class="footer-links" style="pointer-events: none;">
+                        <li><span style="color: rgba(255,255,255,0.7);">วันจันทร์ - ศุกร์</span></li>
+                        <li><span style="color: var(--accent); font-weight: 500;">08:00 น. - 18:00 น.</span></li>
+                        <li><span style="color: rgba(255,255,255,0.7);">วันเสาร์ - อาทิตย์</span></li>
+                        <li><span style="color: var(--accent); font-weight: 500;">09:00 น. - 19:00 น.</span></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact info Column -->
+                <div class="footer-col footer-info">
+                    <h4>ที่อยู่ร้าน</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> เลขที่ 123 ซอยสุขุมวิท 23 แขวงคลองเตยเหนือ เขตวัฒนา กรุงเทพฯ 10110</p>
+                    <p><i class="fa-solid fa-phone"></i> 02-123-4567</p>
+                    <p><i class="fa-solid fa-envelope"></i> hello@aromabloom.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aroma & Bloom Cafe & Florist. All rights reserved.</p>
+                <p>Designed for Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Bundle Link -->
+    <script src="main.js"></script>
+</body>
+</html>
